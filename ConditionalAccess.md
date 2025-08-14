@@ -1,0 +1,1 @@
+- [Conditional Access as Code](https://github.com/AlexFilipin/ConditionalAccess?tab=readme-ov-file)
