@@ -1,1 +1,2 @@
 - [Conditional Access as Code](https://github.com/AlexFilipin/ConditionalAccess?tab=readme-ov-file)
+- [Conditional Access Dokumentieren](https://github.com/nicolonsky/ConditionalAccessDocumentation)
