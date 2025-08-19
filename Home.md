@@ -10,6 +10,10 @@
 ```powershell
 iwr -useb https://christitus.com/win | iex
 ```
+# Windows 11 - Kompatibilität Tool
+```cmd
+https://aka.ms/GetPCHealthCheckApp
+```
 
 # Windows 11 Home Installation
 ## Lokalen Benutzer erstellen ohne Microsoft Konto
