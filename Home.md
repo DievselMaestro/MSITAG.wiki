@@ -25,5 +25,5 @@ https://support.microsoft.com/de-de/office/installieren-oder-erneutes-installier
 
 # Dism
 ```cmd
-dism /online DISM /Online /Cleanup-Image /RestoreHealth
+DISM /Online /Cleanup-Image /RestoreHealth
 ```
