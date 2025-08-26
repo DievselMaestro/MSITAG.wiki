@@ -22,7 +22,7 @@ Bei der Aufforderung Benutzer zu erstellen Tastenkombination `CTRL+F10` drücken
 start ms-cxh:localonly
 ```
 
-# Outlook (Classic)
+# Download Outlook (Classic)
 ```cmd
 https://support.microsoft.com/de-de/office/installieren-oder-erneutes-installieren-des-klassischen-outlook-auf-einem-windows-pc-5c94902b-31a5-4274-abb0-b07f4661edf5#download
 ```
