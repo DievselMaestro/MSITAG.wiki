@@ -3,6 +3,7 @@
 1. [[Teamviewer ‐ Host]]
 1. [[M365]]
 1. [[Azure]]
+1. [[Windows 11]]
 
 
 # [[Winutil]]
@@ -10,17 +11,7 @@
 ```powershell
 iwr -useb https://christitus.com/win | iex
 ```
-# Windows 11 - Kompatibilität Tool
-```cmd
-https://aka.ms/GetPCHealthCheckApp
-```
 
-# Windows 11 Home Installation
-## Lokalen Benutzer erstellen ohne Microsoft Konto
-Bei der Aufforderung Benutzer zu erstellen Tastenkombination `CTRL+F10` drücken. In der Console untenstehenden Befehl eingeben:
-```cmd
-start ms-cxh:localonly
-```
 
 # Download Outlook (Classic)
 ```cmd
