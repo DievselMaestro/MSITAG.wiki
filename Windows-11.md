@@ -19,6 +19,6 @@ Tippe folgenden Befehl ein: `OOBE\BYPASSNRO`
 
 Drücke Enter. Der PC startet neu.
 
-Nach dem Neustart hast du im Netzwerk-Bildschirm die Option "Ich habe kein Internet".
+Nach dem Neustart hast du im Netzwerk-Bildschirm die Option "`Ich habe kein Internet`".
 
-Klicke darauf und wähle dann "Mit eingeschränkter Einrichtung fortfahren". Jetzt kannst du ganz normal einen lokalen Benutzernamen eingeben.
+Klicke darauf und wähle dann "`Mit eingeschränkter Einrichtung fortfahren`". Jetzt kannst du ganz normal einen lokalen Benutzernamen eingeben.
