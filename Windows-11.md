@@ -9,3 +9,16 @@ Bei der Aufforderung Benutzer zu erstellen Tastenkombination `CTRL+F10` drücken
 ```cmd
 start ms-cxh:localonly
 ```
+
+## 2. Die "Bypass"-Methode (Empfohlen)
+Anstatt zu versuchen, den lokalen Dialog blind zu erzwingen, kannst du die gesamte Online-Pflicht aushebeln. Das ist der zuverlässigste Weg:
+
+Drücke in der Sprachauswahl/Region-Auswahl UMSCHALT + F10.
+
+Tippe folgenden Befehl ein: OOBE\BYPASSNRO
+
+Drücke Enter. Der PC startet neu.
+
+Nach dem Neustart hast du im Netzwerk-Bildschirm die Option "Ich habe kein Internet".
+
+Klicke darauf und wähle dann "Mit eingeschränkter Einrichtung fortfahren". Jetzt kannst du ganz normal einen lokalen Benutzernamen eingeben.
