@@ -13,9 +13,9 @@ start ms-cxh:localonly
 ## 2. Die "Bypass"-Methode (Empfohlen)
 Anstatt zu versuchen, den lokalen Dialog blind zu erzwingen, kannst du die gesamte Online-Pflicht aushebeln. Das ist der zuverlässigste Weg:
 
-Drücke in der Sprachauswahl/Region-Auswahl UMSCHALT + F10.
+Drücke in der Sprachauswahl/Region-Auswahl `UMSCHALT + F10`.
 
-Tippe folgenden Befehl ein: OOBE\BYPASSNRO
+Tippe folgenden Befehl ein: `OOBE\BYPASSNRO`
 
 Drücke Enter. Der PC startet neu.
 
