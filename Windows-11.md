@@ -3,6 +3,10 @@
 https://aka.ms/GetPCHealthCheckApp
 ```
 
+## Windows 11 installation unsupported System
+```cmd
+setup.exe /product server 
+```
 # Windows 11 - Home Installation
 ## Lokalen Benutzer erstellen ohne Microsoft Konto
 Bei der Aufforderung Benutzer zu erstellen Tastenkombination `CTRL+F10` drücken. In der Console untenstehenden Befehl eingeben:
