@@ -10,7 +10,6 @@
 
 ```powershell
 iwr -useb https://christitus.com/win | iex
-iex "& { $(irm christitus.com/win) } -Config https://github.com/DievselMaestro/MSITAG/blob/main/MSITAG-CF-Conf.json -Run"
 ```
 Mit Konfiguration Datei:
 ```powershell
