@@ -13,7 +13,7 @@ iwr -useb https://christitus.com/win | iex
 ```
 Mit Konfiguration Datei:
 ```powershell
-iex "& { $(irm christitus.com/win) } -Config https://github.com/DievselMaestro/MSITAG/blob/main/MSITAG-CF-Conf.json -Run"
+irm "https://raw.githubusercontent.com/DievselMaestro/MSITAG/main/MSITAG-CF-Conf.json" -OutFile "$env:TEMP\MSITAG-CF-Conf.json"; & ([ScriptBlock]::Create((irm "https://christitus.com/win"))) -Config "$env:TEMP\MSITAG-CF-Conf.json" -Run
 ```
 
 # Download Outlook (Classic)
